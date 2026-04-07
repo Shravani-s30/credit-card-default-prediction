@@ -1,0 +1,2 @@
+This project builds a machine learning model to predict whether a customer will default on their credit card payments based on historical financial and behavioral data. The workflow includes data cleaning, exploratory data analysis (EDA), feature scaling, model training using multiple classification algorithms, and performance evaluation using key metrics such as accuracy, precision, recall, and F1-score.
+The final model helps identify high-risk customers and supports better credit risk decision-making for financial institutions.
